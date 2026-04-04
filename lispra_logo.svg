@@ -1,0 +1,52 @@
+<svg width="680" height="220" viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .logo-bg { fill: #1a1a2e; }
+    .paren { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .p1 { stroke: #7c6af7; stroke-width: 9; }
+    .p2 { stroke: #a78bfa; stroke-width: 7; }
+    .p3 { stroke: #c4b5fd; stroke-width: 5; }
+    .dot { fill: #7c6af7; }
+    .dot2 { fill: #a78bfa; }
+    .dot3 { fill: #c4b5fd; }
+    .title { font-family: 'SF Mono', 'Fira Code', monospace; font-size: 58px; font-weight: 700; fill: #f0eeff; letter-spacing: 8px; }
+    .sub { font-family: 'SF Mono', 'Fira Code', monospace; font-size: 15px; font-weight: 400; fill: #a78bfa; letter-spacing: 3px; }
+    .accent { fill: #7c6af7; }
+    .glow-line { stroke: #7c6af7; stroke-width: 1.5; opacity: 0.4; }
+  </style>
+
+  <rect width="680" height="220" rx="16" class="logo-bg"/>
+
+  <line x1="40" y1="210" x2="640" y2="210" class="glow-line"/>
+  <line x1="40" y1="10" x2="640" y2="10" class="glow-line"/>
+
+  <path d="M 72 55 Q 48 110 72 165" class="paren p1" fill="none"/>
+  <path d="M 86 65 Q 66 110 86 155" class="paren p2" fill="none"/>
+  <path d="M 98 74 Q 82 110 98 146" class="paren p3" fill="none"/>
+
+  <circle cx="72" cy="55" r="5" class="dot"/>
+  <circle cx="72" cy="165" r="5" class="dot"/>
+  <circle cx="86" cy="65" r="4" class="dot2"/>
+  <circle cx="86" cy="155" r="4" class="dot2"/>
+  <circle cx="98" cy="74" r="3" class="dot3"/>
+  <circle cx="98" cy="146" r="3" class="dot3"/>
+
+  <path d="M 600 55 Q 624 110 600 165" class="paren p1" fill="none"/>
+  <path d="M 586 65 Q 606 110 586 155" class="paren p2" fill="none"/>
+  <path d="M 574 74 Q 590 110 574 146" class="paren p3" fill="none"/>
+
+  <circle cx="600" cy="55" r="5" class="dot"/>
+  <circle cx="600" cy="165" r="5" class="dot"/>
+  <circle cx="586" cy="65" r="4" class="dot2"/>
+  <circle cx="586" cy="155" r="4" class="dot2"/>
+  <circle cx="574" cy="74" r="3" class="dot3"/>
+  <circle cx="574" cy="146" r="3" class="dot3"/>
+
+  <text x="340" y="128" text-anchor="middle" class="title">LISPRA</text>
+
+  <rect x="210" y="148" width="260" height="1.5" class="accent" opacity="0.6"/>
+
+  <text x="340" y="172" text-anchor="middle" class="sub">LISP EDITOR  ·  SBCL REPL</text>
+
+  <circle cx="197" cy="169" r="3" class="dot2"/>
+  <circle cx="483" cy="169" r="3" class="dot2"/>
+</svg>

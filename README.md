@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="lispra_logo.svg" alt="LISPRA logo" width="600"/>
+</p>
+
 # LISPRA
 
 A lightweight LISP editor with an integrated SBCL REPL, built with PyQt6.
