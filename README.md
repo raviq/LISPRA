@@ -118,4 +118,4 @@ This project is licensed under the GNU General Public License v3.0 — see the [
 
 ## Author
 
-**Rafik Hadfi** — [rafik.hadfi@gmail.com](mailto:rafik.hadfi@gmail.com)
+**Rafik Hadfi** ([rafik.hadfi@gmail.com](mailto:rafik.hadfi@gmail.com))
